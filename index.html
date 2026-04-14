@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seu Nome - Currículo</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f7f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    /* Cabeçalho */
+    header {
+      background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+      color: white;
+      padding: 50px 60px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-size: 1.3rem;
+      opacity: 0.95;
+    }
+
+    .contato {
+      margin-top: 20px;
+      font-size: 1.05rem;
+    }
+
+    .contato a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+    }
+
+    .contato a:hover {
+      text-decoration: underline;
+    }
+
+    /* Conteúdo principal */
+    .main {
+      display: flex;
+      gap: 40px;
+      padding: 50px 60px;
+    }
+
+    /* Coluna esquerda */
+    .left {
+      flex: 2;
+    }
+
+    section {
+      margin-bottom: 45px;
+    }
+
+    h2 {
+      color: #1e3a8a;
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      border-bottom: 3px solid #3b82f6;
+      padding-bottom: 8px;
+      display: inline-block;
+    }
+
+    .job {
+      margin-bottom: 28px;
+    }
+
+    .job h3 {
+      color: #1e40af;
+      margin-bottom: 5px;
+    }
+
+    .job .empresa {
+      font-weight: bold;
+      color: #334155;
+    }
+
+    .job .periodo {
+      color: #64748b;
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    /* Coluna direita */
+    .right {
+      flex: 1;
+      border-left: 1px solid #e2e8f0;
+      padding-left: 40px;
+    }
+
+    .info {
+      margin-bottom: 35px;
+    }
+
+    .info h3 {
+      color: #1e3a8a;
+      margin-bottom: 12px;
+      font-size: 1.2rem;
+    }
+
+    .info p {
+      margin-bottom: 8px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill {
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 8px 16px;
+      border-radius: 30px;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    /* Rodapé */
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .main {
+        flex-direction: column;
+        padding: 40px 30px;
+      }
+      .right {
+        border-left: none;
+        padding-left: 0;
+        border-top: 1px solid #e2e8f0;
+        padding-top: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Cabeçalho -->
+    <header>
+      <h1>Alivan Gabriel de Moraes</h1>
+      <p>Desenvolvedor Full Stack | Analista de Sistemas</p>
+      <div class="contato">
+        <a href="mailto:seuemail@gmail.com">seuemail@gmail.com</a> |
+        <a href="https://linkedin.com/in/seuusuario" target="_blank">linkedin.com/in/seuusuario</a> |
+        <a href="https://github.com/seuusuario" target="_blank">github.com/seuusuario</a><br>
+        Laranjeiras do Sul, PR | (41) 99999-9999
+      </div>
+    </header>
+
+    <div class="main">
+      <!-- Coluna Esquerda -->
+      <div class="left">
+        <section>
+          <h2>Perfil Profissional</h2>
+          <p>Profissional apaixonado por tecnologia com mais de 4 anos de experiência em desenvolvimento web. Especialista em criar soluções eficientes, escaláveis e com excelente experiência do usuário. Busco sempre aprender novas tecnologias e contribuir para projetos inovadores.</p>
+        </section>
+
+        <section>
+          <h2>Experiência Profissional</h2>
+          
+          <div class="job">
+            <h3>Desenvolvedor Full Stack</h3>
+            <div class="empresa">Empresa ABC Tecnologia • Curitiba, PR</div>
+            <div class="periodo">Jan 2024 - Presente</div>
+            <ul>
+              <li>Desenvolvimento de aplicações web utilizando React, Node.js e PostgreSQL</li>
+              <li>Liderança técnica de um squad de 4 desenvolvedores</li>
+              <li>Redução de 40% no tempo de carregamento das páginas principais</li>
+              <li>Implementação de integração com APIs de pagamento</li>
+            </ul>
+          </div>
+
+          <div class="job">
+            <h3>Desenvolvedor Front-end</h3>
+            <div class="empresa">Startup XYZ • Curitiba, PR</div>
+            <div class="periodo">Mar 2022 - Dez 2023</div>
+            <ul>
+              <li>Criação de interfaces responsivas com HTML, CSS e JavaScript</li>
+              <li>Desenvolvimento de componentes reutilizáveis em Vue.js</li>
+              <li>Colaboração direta com o time de UX/UI</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>Formação Acadêmica</h2>
+          <div class="job">
+            <h3>Bacharel em Ciência da Computação</h3>
+            <div class="empresa">Universidade Federal do Paraná (UFPR)</div>
+            <div class="periodo">2018 - 2022</div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Coluna Direita -->
+      <div class="right">
+        <div class="info">
+          <h3>Idiomas</h3>
+          <p><strong>Português</strong> - Nativo</p>
+          <p><strong>Inglês</strong> - Avançado (C1)</p>
+        </div>
+
+        <div class="info">
+          <h3>Habilidades Técnicas</h3>
+          <div class="skills">
+            <span class="skill">HTML5</span>
+            <span class="skill">CSS3</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">TypeScript</span>
+            <span class="skill">React</span>
+            <span class="skill">Node.js</span>
+            <span class="skill">Python</span>
+            <span class="skill">SQL</span>
+            <span class="skill">Git</span>
+            <span class="skill">Docker</span>
+          </div>
+        </div>
+
+        <div class="info">
+          <h3>Informações Adicionais</h3>
+          <p><strong>Disponibilidade:</strong> Imediata</p>
+          <p><strong>LinkedIn:</strong> linkedin.com/in/seuusuario</p>
+          <p><strong>GitHub:</strong> github.com/seuusuario</p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      Currículo atualizado em abril de 2026
+    </footer>
+  </div>
+
+</body>
+</html>
